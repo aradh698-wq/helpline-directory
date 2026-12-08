@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+    color: #26364a;
+    line-height: 1.6;
+}
+
+header {
+    background: #ffffff;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    color: #4169a1;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin: 10px;
+}
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: #e4edff;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #315a91;
+}
+
+.hero p {
+    margin: 15px;
+}
+
+.main-btn, .call-btn {
+    display: inline-block;
+    background: #4169a1;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.emergency {
+    background: #fff0ef;
+    text-align: center;
+    padding: 35px 15px;
+    margin: 25px;
+    border-radius: 12px;
+}
+
+.emergency h2 {
+    color: #b33c3c;
+}
+
+.call-btn {
+    background: #d34b4b;
+}
+
+section {
+    padding: 45px 7%;
+    text-align: center;
+}
+
+#search {
+    width: 80%;
+    max-width: 500px;
+    padding: 14px;
+    margin: 25px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card, .awareness-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+.card h3 {
+    color: #4169a1;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 15px;
+    background: #3b936d;
+    color: white;
+    padding: 9px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.awareness-box {
+    margin: 20px auto;
+    max-width: 700px;
+    text-align: left;
+}
+
+.awareness-box h3 {
+    color: #4169a1;
+}
+
+.awareness-box ul {
+    padding-left: 25px;
+}
+
+footer {
+    background: #263b59;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    #search {
+        width: 100%;
+        margin: 20px 0;
+    }
+}
